@@ -1,1 +1,2 @@
-Welcome to the FE-repo wiki!
+## 프로젝트 목적
+고투게더 서비스 플랫폼 리뉴얼
